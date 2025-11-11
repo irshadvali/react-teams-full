@@ -86,7 +86,16 @@ const Button = styled.button`
   background: ${({ disabled }) => (disabled ? "#ccc" : "#1890ff")};
   margin-left: 10px;
 `;
-
+const CButton = styled.button`
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: ${({ disabled }) => (disabled ? "not-allowed" : "pointer")};
+  font-weight: 500;
+  color: #fff;
+  background: ${({ disabled }) => (disabled ? "#ccc" : "#1890ff")};
+  margin-left: 10px;
+`;
 export default function MonthYearPicker({ onDateChange }) {
   const [selectedMonth, setSelectedMonth] = useState("");
   const [selectedYear, setSelectedYear] = useState("");
